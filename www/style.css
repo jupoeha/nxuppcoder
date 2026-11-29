@@ -1,0 +1,10 @@
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:720px;margin:0 auto;padding:24px;color:#222;line-height:1.7}
+header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #ddd;padding-bottom:12px}
+header h1{font-size:22px;margin:0}
+nav a{margin-left:16px;color:#06c;text-decoration:none}
+h2{font-size:20px}h3{font-size:16px}
+.current{font-size:28px;font-weight:600;margin:8px 0}
+table.forecast{border-collapse:collapse;width:100%;margin:12px 0}
+table.forecast th,table.forecast td{border-bottom:1px solid #ddd;padding:6px 8px;text-align:left;font-size:14px}
+table.forecast th{color:#666}
+footer{margin-top:40px;border-top:1px solid #ddd;padding-top:12px;color:#888;font-size:13px}
